@@ -155,6 +155,7 @@ AI 会自己把它装成 skill。
 
 | 仓库 | 许可证 | 本仓库如何使用 |
 |---|---|---|
+| [qiayue/OpenGeFei](https://github.com/qiayue/OpenGeFei)（哥飞本人仓库） | 无 LICENSE（README 允许注明出处转载） | 一手补充来源（优先级最高），逐条注明仓库路径 |
 | [hlwhut225/gefei-knowledge-base](https://github.com/hlwhut225/gefei-knowledge-base) | 未声明 | 主要补充来源，逐条注明文件路径 |
 | [32103210/gefei-seo-guide](https://github.com/32103210/gefei-seo-guide) | MIT | 仅参考比对 |
 | [32103210/gefei-seo-handbook](https://github.com/32103210/gefei-seo-handbook) | CC BY-NC-SA 4.0 | 仅参考比对，未摘录内容 |
@@ -163,6 +164,7 @@ AI 会自己把它装成 skill。
 | [huodesheng/sitemap-monitor-ext](https://github.com/huodesheng/sitemap-monitor-ext) | MIT | 工具参考 |
 | [ifyour/gefei-seo-skill](https://github.com/ifyour/gefei-seo-skill) | MIT | 仅对照 |
 | [tens1x/gefei-perspective-skill](https://github.com/tens1x/gefei-perspective-skill) | MIT（README 声明） | 仅对照 |
+| [gangbo/gefei-make-money](https://github.com/gangbo/gefei-make-money) | 未声明 | 哥飞评论补充 + 学员内容蒸馏（见下方第 5 条） |
 
 3. **公开流传的哥飞群聊截图**（2026-10-04、2026-10-22，及一条无日期）：哥飞本人发言的文字整理见 [sources/group-chat/20261004.md](sources/group-chat/20261004.md)、[sources/group-chat/20261022.md](sources/group-chat/20261022.md)；与刘小排的分工定位见 [sources/group-chat/刘小排分工.md](sources/group-chat/刘小排分工.md)。不含截图原图与其他群友发言。
 
@@ -178,7 +180,9 @@ AI 会自己把它装成 skill。
 
 ## 许可证
 
-本仓库的整理与提炼内容以 [CC BY-NC 4.0](LICENSE) 发布（署名-非商业性使用：可转载、修改，不可商用）。哥飞原文及各原作者的著作权不变。
+本仓库的整理与提炼内容以 [CC BY-NC 4.0](LICENSE)（SPDX：`CC-BY-NC-4.0`）发布（署名-非商业性使用：可转载、修改，不可商用）。哥飞原文及各原作者的著作权不变。
+
+> 说明：[LICENSE](LICENSE) 为 Creative Commons 官方 `CC BY-NC 4.0` 完整法律文本；因 GitHub 内置许可证识别器（Licensee）不自动识别非商业性（NC）条款的 Creative Commons 协议，仓库侧边栏与 API 会显示 `Other` / `NOASSERTION`，实际许可条款以 [LICENSE](LICENSE) 原文为准。
 
 ## 删除请求
 

@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-07（仓库自动化校验与清单对齐）
+
+- 新增零依赖校验脚本 [scripts/verify_repo.py](scripts/verify_repo.py) 及 GitHub Actions 工作流 [.github/workflows/ci.yml](.github/workflows/ci.yml)，自动校验 JSON 合法性、`BUILD_MANIFEST.json` 与 `capability-destinations.json` 覆盖及 SHA-256 哈希一致、全部 `gefei*/SKILL.md` frontmatter、内部 Markdown 链接与锚点、`sources/articles-index.md` 篇数，以及本地绝对路径泄露。
+- 修复清单与元数据漂移：`BUILD_MANIFEST.json` 的 `published_hashes` 补全此前遗漏的 2 张路由能力卡（`gefei-chatgpt-traffic.md`、`gefei-competitor-research.md`），覆盖全部 13 张能力卡与 8 个入口；同步 7 个独立 `gefei-*/SKILL.md` 的 `cangjie.source-title` 与 `gefei/references/cheatsheet.md` 标题中的篇数（`862篇` → `867篇`），并重算对应 SHA-256 哈希。
+- 同步 [README.md](README.md) 公开仓库来源表（补齐 `qiayue/OpenGeFei` 与 `gangbo/gefei-make-money`，与 [SOURCES.md](SOURCES.md) 一致），并在「许可证」小节说明 `LICENSE` 保持 `CC BY-NC 4.0`（SPDX `CC-BY-NC-4.0`）原意以及 GitHub 显示 `Other` / `NOASSERTION` 的原因。
+
 ## 2026-11-17（新增本队执行规则）
 
 - 新增 [本队判词执行规则](gefei/references/practitioner/team-keyword-rules-2026-11-17.md)（**工程约束，非哥飞原话**）：本队 2026-11-10 流水线试跑后自定的 5 条兜底——阈值不凑数（做≥70/不做≤50，不够照实发）、数据缺失不给满分（SERP 空时「供」「强」标无数据、总分封顶）、文案不许含糊（有 Suggest 写「无 Trends 数值」）、同名干扰最多算观察并给收窄词、打分来源必须披露且判分标准公开。

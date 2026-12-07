@@ -1,6 +1,6 @@
 # SOURCES — 信息来源与处理基线
 
-最后更新：2026-11-16（同步【学员内容】蒸馏：gangbo/gefei-make-money commit 4a9859f、yuanqingsong2024/gefei-quest commit bf4e128；公众号蒸馏基线仍为 20261108，UTC+8）。
+最后更新：2026-12-07（公众号蒸馏基线仍为 2026-11-08 / 867 篇，UTC+8；含 2026-11-16 学员内容蒸馏、2026-11-17 本队判词执行规则，及 2026-12-07 仓库自动化校验脚本与清单对齐）。
 
 ## 1. 公众号「哥飞」文章（主来源）
 - 已蒸馏到 **2026-11-08** 及以前发布的文章（共约 867 篇）。全部 867 篇（去重后）的日期、标题、原文链接见 [sources/articles-index.md](sources/articles-index.md)，卡片中以 `YYYYMMDD` 引用。
@@ -56,7 +56,8 @@
 - 前四条对应哥飞判词卡已有的口径（三分结论、意图一致性），属落地兜底；第五条（打分来源与判分标准公开）是本队新增的透明度要求，哥飞原文未涉及。
 
 ## 7. 校验
-用 cangjie-skill 的 `scripts/validate_skill_pack.py <本仓库路径>` 校验，应为 0 errors。
+- 运行本仓库零依赖校验脚本：`python3 scripts/verify_repo.py`（检查 JSON 合法性、`BUILD_MANIFEST.json` 与 `capability-destinations.json` 文件及 SHA-256 哈希一致性、全部 `gefei*/SKILL.md` frontmatter、Markdown 内部链接及锚点、`sources/articles-index.md` 篇数、以及本地绝对路径泄露，应为 0 errors；已接入 [.github/workflows/ci.yml](.github/workflows/ci.yml)）。
+- 也可使用 cangjie-skill 的 `scripts/validate_skill_pack.py <本仓库路径>` 校验，应为 0 errors。
 
 ## 读者反馈
 - 2026-10-28 · X [@growaiskills](https://x.com/growaiskills/status/2115111506060701768)：建议每条经验附原文日期和适用条件，判词时重查近期搜索量和搜索结果页。已采纳：GitHub 来源补原文发布日期；判词/找新词/变现定价/竞品研究四张卡加「数据时效规则」。

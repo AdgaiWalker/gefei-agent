@@ -7,7 +7,7 @@ metadata:
   cangjie.capability-id: cap.gefei.keyword-discovery
   cangjie.capability-revision: 1
   cangjie.bundle-id: bundle.gefei
-  cangjie.source-title: 「哥飞」公众号文章合集（2019–2026，862篇）
+  cangjie.source-title: 「哥飞」公众号文章合集（2019–2026，867篇）
   cangjie.tags: 哥飞, 出海, SEO
 ---
 <!-- capability_id: cap.gefei.keyword-discovery | revision: 1 | status: active -->
