@@ -1,6 +1,6 @@
 # 公众号「哥飞」文章全索引
 
-共 867 篇（2019-10-14 至 2026-11-08，已去重），其中 590 篇有公开 mp.weixin 链接。卡片中以 `YYYYMMDD` 引用的文章可按日期在此查到。本仓库不含文章正文，请到公众号「哥飞」阅读原文。
+共 906 篇（2019-10-14 至 2026-12-24，已去重），其中 595 篇有公开 mp.weixin 链接。卡片中以 `YYYYMMDD` 引用的文章可按日期在此查到。本仓库不含文章正文，请到公众号「哥飞」阅读原文。
 
 | 日期 | 标题 | 原文链接 |
 |---|---|---|
@@ -868,6 +868,45 @@
 | 2026-10-26 | 两件往事，一个决定 | https://mp.weixin.qq.com/s?src=11&timestamp=1793066791&ver=7051&signature=Og4-DOUG8FXMboltueNH2CxOE5RZ9YM5R1yM7H4ALuvHOPq-qNwXBRvM1GMmz-VV6aTLTzntcrlEqkl1F6CzNatLIdp*d3Wg7Vb4tyVY081W1Xrr87amhDeIcNnl0ZnC&new=1 |
 | 2026-10-29 | 【哥飞SEO教程】新站外链还要不要买？先在GSC里对比24小时和28天 | https://mp.weixin.qq.com/s?src=11&timestamp=1793585118&ver=7063&signature=hS-Ca7dKGZOxydKFYvtuuRDgazljtz-MAs-pBsvLerdsvkw0Mo62TDfMyHACL8NmSEIM2gR5iP4HHq6gkXDl74KF36VIPHPvd8InujMZZ-8TqVOhCr3SdSYctdSGJd0I&new=1 |
 | 2026-11-01 | 哥飞社群元旦开始涨价，今天开始双十一超低折扣，为期十一天，以后再也没有这样的优惠价格了 | https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&mid=2650094032&idx=1&sn=05a23f9fcd44f95201fbe3a9560d7da1 |
+| 2026-11-02 | 把维基百科做成抽卡网页，上线不到40天被抽开1亿包 | 无公开短链 |
+| 2026-11-03 | 【哥飞SEO教程】导航站内页拿不到排名？学维基百科做词条页和分类页 | 无公开短链 |
+| 2026-11-04 | 只有474个粉丝，他用AI做的猜历史游戏，开始统计两个多月就有283万次访问 | 无公开短链 |
 | 2026-11-06 | 【哥飞SEO教程】设了 Canonical，谷歌还是收录了复制站：我单日 1 万点击的新站就这么掉了排名 | https://mp.weixin.qq.com/s?src=11&timestamp=1794211495&ver=7077&signature=3KqYhEVuzGbluhKHvgjH5GXRGBrFHBcgn8cE5Qb8oA-jys3i9*hcNQG7iA5ETkbMVKPEmsqPKjendEV2QB66M4BRU5BuIxvBmBBNo*eTp2IHpl5GzBfXkfFxhEYlHM61&new=1&nwr_flag=1 |
 | 2026-11-06 | 哥飞联合谷歌等一起在上海办了一场 AI 出海与增长探索峰会 | https://mp.weixin.qq.com/s?src=11&timestamp=1794211515&ver=7077&signature=3KqYhEVuzGbluhKHvgjH5GXRGBrFHBcgn8cE5Qb8oA8U6mWBYJ5F7RpgNhRV0bTnnr6UmH6LJ56Y9Krmd1bXmiAirh4kQarp*hBYnxWhjR6y9d2I754jz3GJaED7Agzq&new=1&nwr_flag=1 |
+| 2026-11-07 | 业余做到月订阅收入1万美元，这个邮件工具今年3月近一半新用户是AI推荐来的 | 无公开短链 |
 | 2026-11-08 | 【哥飞SEO教程】花了1.7万美元买外链，没把老站救回来 | https://mp.weixin.qq.com/s?src=11&timestamp=1794211495&ver=7077&signature=3KqYhEVuzGbluhKHvgjH5GXRGBrFHBcgn8cE5Qb8oA9goq12ckhicOH55Nj1ywg4CxuTTgT-NRU9ubiQSFhS7gWcDZhIeWxs7EcuWlBXokDUoNVZYjnB48RNgLdBbrTE&new=1&nwr_flag=1 |
+| 2026-11-09 | 接上支付10秒就来了第一单：一位群友的新词站4天收入破千美元 | 无公开短链 |
+| 2026-11-11 | X粉丝不到100，他靠在Reddit发帖，把一个AI做App界面的工具做到月收入1.7万美元 | 无公开短链 |
+| 2026-11-12 | 他把“晒收入”做成一个网站，上线一年累计收入40万美元，还促成了216笔网站交易 | 无公开短链 |
+| 2026-11-13 | 【哥飞SEO教程】用谷歌搜索模拟器看懂 On Page SEO：把你的网页和排在前面的网页放一起比 | 无公开短链 |
+| 2026-11-15 | 为了让不懂代码的你也能做游戏站，我做了一个游戏站引擎 | 无公开短链 |
+| 2026-11-16 | 第一家公司被疫情拖垮后，夫妻俩做了个互动幻灯片网站，靠SEO和口碑做到每月4万美元 | 无公开短链 |
+| 2026-11-17 | 独立开发者做了个猜东西大小的网页游戏，3个月有1250万次访问 | 无公开短链 |
+| 2026-11-18 | 巴西程序员休假时做了个世界杯网页游戏，近1200万人玩过 | 无公开短链 |
+| 2026-11-19 | AI 只读你文章的前半段？清迈SEO大会回来，我和Span聊了50分钟 | 无公开短链 |
+| 2026-11-20 | 一个日本开发者每天做一个网页小游戏，两个半月有1700万次访问 | 无公开短链 |
+| 2026-11-22 | 买了 10 个月的域名，终于用几个小时把产品做出来了：Pimg.app 诞生记 | 无公开短链 |
+| 2026-11-22 | 日本程序员做了个煎玉子烧的网页游戏，一个月有320多万次访问 | 无公开短链 |
+| 2026-11-24 | 出十道题测谁是假朋友，这个网站10月有6700多万次访问 | 无公开短链 |
+| 2026-11-25 | 专门告诉你OpenAI有没有重置Codex额度的网站，10月有300多万次访问 | 无公开短链 |
+| 2026-11-26 | 和全世界的陌生人一起在网上自习，这个网站10月有260多万次访问 | 无公开短链 |
+| 2026-11-27 | 前验光师照着赚钱的产品做了个AI短视频工具，累计收入61.7万美元 | 无公开短链 |
+| 2026-11-28 | 帮自由职业者找订单，两人团队做到了月订阅收入约2万美元 | 无公开短链 |
+| 2026-11-29 | 做网站一年多只赚几百美元，这次一个新站收款超过1100美元 | 无公开短链 |
+| 2026-11-30 | 新iPhone到店几分钟就抢光，他做了个补货提醒网站，五周收入3.78万美元 | 无公开短链 |
+| 2026-12-01 | 【哥飞SEO教程】上不上新页面，先看 GSC 两个信号：一个内页 10 小时来了一千多访客，一个站被谷歌判了死刑 | 无公开短链 |
+| 2026-12-02 | 累计收入157万美元，让大家像打游戏一样学编程 | 无公开短链 |
+| 2026-12-03 | 我在深圳讲的19个SEO实战技巧，2026年依然有效 | 无公开短链 |
+| 2026-12-07 | 做老词，什么时候都不晚！从日入万刀到长期经营，「不晚」的出海实战方法论 | 无公开短链 |
+| 2026-12-08 | 5 年才做到月入 1 万美元，又用 8 个月涨到 4.4 万，这个免费表单怎么做到的？ | 无公开短链 |
+| 2026-12-09 | 一个 Base64 解码站，月访问 344 万，我估它一个月广告收入至少 3.4 万美金 | 无公开短链 |
+| 2026-12-10 | 年入1030万元的开源公司，没有销售团队 | 无公开短链 |
+| 2026-12-11 | 累计7.8万美元，一人做的AI发音练习站 | 无公开短链 |
+| 2026-12-12 | 【哥飞SEO教程】付费提交AI导航站值不值？我用utm算了三家的账 | 无公开短链 |
+| 2026-12-14 | 900张票提前卖光，第七届哥飞出海大会18场分享都讲了啥 | https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&mid=2650095495&idx=1&sn=506392297673ccd407d5d3b3651cc1d0 |
+| 2026-12-17 | 参加完哥飞出海大会，我决定先放下 9 万字干货，想透这 4 个本质 | 无公开短链 |
+| 2026-12-18 | 一个晚上加一个白天，198个网站上线：第四届上站Hackathon获奖作品都做了啥 | 无公开短链 |
+| 2026-12-21 | 外链越买越多，流量还是归零：Loki讲谷歌这十几年在打哪些SEO做法 | https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&mid=2650095588&idx=1&sn=40ba7837a759fd8f6878c5f8564c52d9&chksm=be5d530748b89b6f0e20d8d6272e0f2e7b21181f393567be92e8178021d852e60d6571f6312c&nwr_flag=1 |
+| 2026-12-22 | 8万star的开源项目只赚了几十万美金，生姜 Iris讲出海产品怎么先找到前10个用户 | https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&mid=2650095604&idx=1&sn=c8a913586f8fc9a57434b0ab34fe47c0&chksm=be300da7cb032f22d4f833ad8d9ef938af085134ecd33ab66de11382e8da1e84a3b6d27defdd&nwr_flag=1 |
+| 2026-12-23 | 从月入万刀跌到归零又做回去：Sunday拆解找词、选词和看站 | https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&mid=2650095629&idx=1&sn=29e0fcbd808701b21bf72e01b1393240&chksm=be3c75eecfc6028daed5870158e97cc034f58b6378d8d085f3513702919518bcf643d097c6f4&scene=0&xtrack=1&nwr_flag=1 |
+| 2026-12-24 | 写榜单把自己排第一，AI只引用竞品：大罗拆解GEO实操做法 | https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&mid=2650095642&idx=1&sn=da9f9488435db85baabc096a163f3e1f&chksm=be72a85603d51897faf73d97656c4c3622783cd4ed0fb5e7b0abe0b26b77e04c7dbe26606215&nwr_flag=1 |

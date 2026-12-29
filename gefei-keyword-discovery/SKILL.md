@@ -7,7 +7,7 @@ metadata:
   cangjie.capability-id: cap.gefei.keyword-discovery
   cangjie.capability-revision: 1
   cangjie.bundle-id: bundle.gefei
-  cangjie.source-title: 「哥飞」公众号文章合集（2019–2026，867篇）
+  cangjie.source-title: 「哥飞」公众号文章合集（2019–2026，906篇）
   cangjie.tags: 哥飞, 出海, SEO
 ---
 <!-- capability_id: cap.gefei.keyword-discovery | revision: 1 | status: active -->
@@ -80,6 +80,18 @@ metadata:
 - **网页休闲游戏热度调研方法**：只写亲自打开并核对过的页面事实；Poki live / Popular、CrazyGames Hot（自称近 24 小时升温）、StatKraken 累计票、WebGameSpy 同时在线约数、itch.io 网页区要分开看，互不算同一市场。来源：https://github.com/gangbo/gefei-make-money 路径 research/notes/trending-web-casual-games-2026-11-12.md（commit 4a9859f，2026-11-13）
 - **机会判断（学员结论）**：个人开发者优先「两键或一键、秒重开、十几秒内能感到核心乐趣」的轻量 HTML5，不要把「当前在线最高」（如 MineFun.io / Bloxd.io / 大 IP）当成仿做清单；「新钩子 + 门户推荐」可以几天内拉起来。来源同上。
 - **商机筛选补充（学员方法）**：对候选做「Agent 替代测试」——若用户把任务交给 AI Agent 就能完成，则不宜当独立站机会；抗聊天替代 ≠ 市场有空缺 ≠ SEO 能打得进。来源：https://github.com/gangbo/gefei-make-money 路径 research/notes/opportunities-rescreen-2026-11-08.md（commit 07e5cbc，2026-11-11）
+
+### 公众号补充（2026-11-02～12-24 文章，2026-12-29 整理）
+- **新词从源头找，把信源固定下来**：Google Trends 常是第二现场。游戏词看资讯站、玩家社区、主播视频；AI 模型词看官网、博客、官方推特、开发者社区；AI 玩法词看刷屏推特和 Higgsfield 这类站。每天过一遍固定信源，记下新名词的发布时间、讨论量和现有页面，再查趋势和搜索结果。来源：公众号《我在深圳讲的19个SEO实战技巧，2026年依然有效》(20261203)
+- **从自家 GSC 首页曝光里找下一个词**：首页曝光里出现了首页没讲的需求，就是新内页的候选词。操作见 `gefei-gsc-diagnosis` 同日补充。来源：公众号《【哥飞SEO教程】上不上新页面，先看 GSC 两个信号》(20261201)
+- **案例里的几类需求来源**：①抢不到的热门新品（新机、游戏机、显卡），做查库存和补货提醒；②新产品、新功能周边的小需求，如 Codex 额度重置提醒；③“用户知道有问题、但说不清问题在哪”的需求，用 AI 拆细打分。来源：公众号《新iPhone到店几分钟就抢光，他做了个补货提醒网站，五周收入3.78万美元》(20261130)、公众号《专门告诉你OpenAI有没有重置Codex额度的网站，10月有300多万次访问》(20261125)、公众号《累计7.8万美元，一人做的AI发音练习站》(20261211)
+- **照着已赚钱的产品找点子（StoryShort 案例）**：创始人 Samuel Rondot 先看别人晒的收入，再查流量来源：主要靠广告的复制最快，主要靠 SEO 的要等更久。来源：公众号《前验光师照着赚钱的产品做了个AI短视频工具，累计收入61.7万美元》(20261127)
+
+> 以下为嘉宾、群友或转载稿作者的经验，非哥飞本人原话；与哥飞冲突时以哥飞为准。
+
+- **【嘉宾 Sunday】找词循环网与五种思维**：站找词、词找站、站找站、词找词循环外扩，产出取决于圈数、起点（如 TrustMRR 上的站）和扩散方式。五种思维：找邻居、换说法、看新增、看钱、看聚合。公开词根挖挤了，就换起点，或换成“站根”：每天盯一批大站的 sitemap 新页面；也可看 vercel.app 下的新站。来源：公众号《从月入万刀跌到归零又做回去：Sunday拆解找词、选词和看站》(20261223)
+- **【嘉宾「不晚」】自建词根与迁移**：把需求拆成动作、输入、输出、修饰词、人群、场景再组合；新模型出来后想它对应的老需求；看 pages.dev、workers.dev 上的高流量项目和 API 平台热门模型；把社媒上火的 APP 玩法做成网页版。他认为一个找词方法可能管不了半年。来源：公众号《做老词，什么时候都不晚！从日入万刀到长期经营，「不晚」的出海实战方法论》(20261207)
+- **【作者 kristoff 复盘】顺着已验证的同类词找下一个**：看到 hotel lobby ai 有人出单后，问 AI 找同类词源头，再逐个查趋势，选中刚起量的 burning bridges ai。来源：公众号《做网站一年多只赚几百美元，这次一个新站收款超过1100美元》(20261129)
 
 ## A1 — 原文中的应用 (Past Application)
 

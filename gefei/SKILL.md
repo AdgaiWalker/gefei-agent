@@ -9,7 +9,7 @@ metadata:
   cangjie.capability-count: 13
   cangjie.entrypoint-count: 8
 ---
-# 「哥飞」公众号文章合集（2019–2026，867篇） — 来源路由入口（compact pack）
+# 「哥飞」公众号文章合集（2019–2026，906篇） — 来源路由入口（compact pack）
 
 > **数据时效**：各卡出处旁标了原文发布日期。方法可复用；搜索量、竞争、价格等历史数据，判词/找词/定价时一律按当前重查再下结论（2026-10-28 加）。
 
@@ -76,3 +76,5 @@ metadata:
 ## 实战补充来源（非哥飞）
 判词、定价、建站选型、收款问题可另读 `references/practitioner/ximen-2026-10-27.md`。引用时单独成段，标「西门出海经验，哆啦 2026-10-27 整理（个人笔记，非哥飞原话）」，不得混作哥飞原话；与哥飞冲突时以哥飞为准并说明分歧。
 2026-11-16 另有两份【学员内容】蒸馏（非哥飞原话）：`references/practitioner/student-gangbo-2026-11.md`（网页休闲游戏调研、游戏开发 AI Skill/MCP、Ren'Py 网页体积与嵌入、Agent 替代测试），`references/practitioner/student-gefei-quest-2026-11.md`（GEO/AEO checklist、2026-11-10～16 日更快照）。引用时必须标「学员内容」，不得混作哥飞原话；与哥飞冲突时以哥飞为准。数字下结论前须重查。
+2026-12-29 新增【学员内容】`references/practitioner/student-gefei-quest-2026-12.md`（GEO 清单增补、Google 官方口径摘录、候选词粗排与竞品缺口卡、Agent 变现渠道快照），引用规则同上。
+同日各能力卡新增「公众号补充（2026-11-02～12-24 文章）」小节。其中带【嘉宾…】【群友…】【作者…】【转载稿…】标签的条目是他人经验，引用时写明发言人，不当作哥飞原话。
