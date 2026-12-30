@@ -4,6 +4,9 @@
 
 **定位（哥飞原话）**：小排老师教你做产品；哥飞教你怎么找到可以做产品的需求，以及做出产品后怎么推销出去赚到钱。
 
+- **新词实战演示**：[查看新词站的实际效果](https://usd.goodloop.si/?utm_source=gefei-agent&utm_medium=readme&utm_campaign=eco-link-2026q4)
+- **定制 Agent / 实战带做**：[联系未然界域科技工作室](https://cuspnow.com/?utm_source=gefei-agent&utm_medium=readme&utm_campaign=eco-link-2026q4)
+
 ## 安装只要一句话
 
 打开 **Claude Code / Cursor / Codex**（或任何能执行命令的 AI Agent），粘贴：
